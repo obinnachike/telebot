@@ -15,7 +15,7 @@ openai.api_key = os.getenv("OPENAI_API_KEY")
 #for memory
 class Reference:
     '''
-    A class to store previous respose from the openAI API
+    A class to store previous response from the openAI API
     '''
 
     def __init__(self) -> None:
